@@ -1,0 +1,154 @@
+/* Style untuk tabel data guru */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 1em;
+  background: #fff;
+  box-shadow: 0 4px 16px #e0e7ef;
+  border-radius: 8px;
+  overflow: hidden;
+  table-layout: auto;
+}
+.data-table th, .data-table td {
+  border: none;
+  padding: 14px 18px;
+  text-align: left;
+  min-width: 120px;
+  word-break: break-word;
+}
+.data-table th {
+  background: linear-gradient(90deg, #007bff 60%, #0056b3 100%);
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+.data-table tr:nth-child(even) {
+  background: #f4f8fb;
+}
+.data-table tr:hover {
+  background: #e6f0ff;
+  transition: background 0.2s;
+}
+.data-table td {
+  color: #333;
+}
+.actions-cell {
+  text-align: center;
+}
+.btn, .link {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #fff;
+  background: #007bff;
+  margin-right: 4px;
+  font-size: 0.97em;
+  box-shadow: 0 2px 6px #e0e7ef;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.btn:hover, .link:hover {
+  background: #0056b3;
+  box-shadow: 0 4px 12px #b3c6e0;
+}
+.btn-cancel {
+  background: #aaa;
+}
+.btn-cancel:hover {
+  background: #888;
+}
+.site-header {
+  background: linear-gradient(90deg, #007bff 60%, #0056b3 100%);
+  color: #fff;
+  padding: 24px 0 12px 0;
+  margin-bottom: 24px;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 8px #e0e7ef;
+}
+.site-title {
+  font-size: 2.1em;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+}
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+  max-width: 100%;
+  padding: 0 4px;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px #e0e7ef;
+  padding: 24px;
+  margin-bottom: 24px;
+  padding: 10px;
+}
+.form-card {
+  max-width: 500px;
+  margin: 0 auto;
+}
+.form-group {
+  margin-bottom: 18px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.form-group input, .form-group select {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+  font-size: 1em;
+  background: #f8fafc;
+  transition: border 0.2s;
+}
+.form-group input:focus, .form-group select:focus {
+  border: 1.5px solid #007bff;
+  outline: none;
+}
+.form-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+/* Responsive untuk layar kecil */
+@media (max-width: 600px) {
+  .data-table th, .data-table td {
+    padding: 8px 6px;
+    font-size: 0.95em;
+  }
+  .site-title {
+    font-size: 1.3em;
+  }
+}
+/* Style untuk search input */
+.search input[type="search"] {
+  padding: 7px 12px;
+  border-radius: 4px;
+  border: 1px solid #cfd8dc;
+  font-size: 1em;
+  background: #f8fafc;
+  margin-right: 8px;
+}
+.search input[type="search"]:focus {
+  border: 1.5px solid #007bff;
+  outline: none;
+}
